@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head th:replace="~{fragments/head :: head(${pizza.nome})}">
+</head>
+
+<body>
+    <div th:replace="~{fragments/navbar :: navbar}"></div>
+    <main class="container">
+        <section class="row">
+            <div class="col-12">
+                <h1 class="fw-bold mb-3">[[${pizza.nome}]]</h1>
+                <h2 class="mb-3">[[${pizza.descrizione}]]</h2>
+                <h3 class="mb-3">[[${pizza.prezzo}]]</h3>
+
+            </div>
+        </section>
+    </main>
+    <div th:replace="~{fragments/footer :: footer}"></div>
+</body>
+
+</html>
